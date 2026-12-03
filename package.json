@@ -1,0 +1,26 @@
+{
+  "name": "deadbox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mensajería de tiempo real DEADBOX con PostgreSQL, Express y Socket.IO.",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check server.js && node --check src/server.js && node --check src/api/http-error.js && node --check src/api/middleware/authenticate.js && node --check src/api/routes/auth.js && node --check src/api/routes/users.js && node --check src/api/routes/chats.js && node --check src/api/routes/admin.js && node --check src/realtime/socket.js && node --check public/app.js && node --check public/sw.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "socket.io": "^4.8.1"
+  }
+}
